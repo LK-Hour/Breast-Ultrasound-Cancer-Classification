@@ -1,0 +1,4 @@
+class,images,width_median,height_median,mean_intensity,std_intensity,lesion_area_fraction_median,images_with_2plus_lesions,share
+normal,133,616.0,493.0,81.009,48.003,0.0,0,0.171
+benign,437,563.0,471.0,86.278,50.989,0.038,16,0.56
+malignant,210,564.0,474.0,79.765,52.267,0.12,1,0.269

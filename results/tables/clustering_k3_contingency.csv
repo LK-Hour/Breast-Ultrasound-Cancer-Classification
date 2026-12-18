@@ -1,0 +1,7 @@
+,features,normal,benign,malignant
+cluster 0,ResNet18 → PCA 50,113,175,150
+cluster 1,ResNet18 → PCA 50,16,103,40
+cluster 2,ResNet18 → PCA 50,4,159,20
+cluster 0,Hand-crafted,56,204,41
+cluster 1,Hand-crafted,61,207,148
+cluster 2,Hand-crafted,16,26,21

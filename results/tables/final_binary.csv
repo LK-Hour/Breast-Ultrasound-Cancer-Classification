@@ -1,0 +1,26 @@
+system,mal_sensitivity,mal_specificity,mal_auc
+ResNet18 fine-tuned · Image (224×224),0.837,0.868,0.931
+SVM (RBF) · ResNet18 (512),0.673,0.896,0.893
+Gradient boosting · ResNet18 (512),0.679,0.885,0.886
+MLP · ResNet18 (512),0.686,0.894,0.888
+Logistic regression · ResNet18 (512),0.735,0.853,0.88
+SVM (linear) · ResNet18 (512),0.644,0.885,0.865
+Random forest · ResNet18 (512),0.659,0.865,0.876
+k-nearest neighbours · ResNet18 (512),0.64,0.86,0.849
+Decision tree · ResNet18 (512),0.602,0.77,0.714
+Logistic regression · Hand-crafted (39),0.713,0.78,0.8
+SVM (RBF) · Hand-crafted (39),0.546,0.885,0.808
+Random forest · Hand-crafted (39),0.643,0.837,0.8
+Gradient boosting · Hand-crafted (39),0.616,0.843,0.789
+SVM (linear) · Hand-crafted (39),0.514,0.891,0.798
+MLP · Hand-crafted (39),0.544,0.873,0.791
+k-nearest neighbours · Hand-crafted (39),0.476,0.885,0.761
+Gradient boosting · Image size only (3),0.54,0.744,0.694
+Random forest · Image size only (3),0.54,0.737,0.703
+Decision tree · Hand-crafted (39),0.524,0.784,0.696
+k-nearest neighbours · Image size only (3),0.314,0.844,0.647
+Decision tree · Image size only (3),0.419,0.773,0.618
+Logistic regression · Image size only (3),0.521,0.488,0.525
+MLP · Image size only (3),0.089,0.97,0.619
+SVM (RBF) · Image size only (3),0.081,0.964,0.638
+SVM (linear) · Image size only (3),0.0,1.0,0.509

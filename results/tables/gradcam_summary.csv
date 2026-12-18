@@ -1,0 +1,5 @@
+true,correct,images,pointing_game,cam_energy_inside,lesion_share_of_image
+benign,False,89,0.3146067415730337,0.2,0.129
+benign,True,348,0.5660919540229885,0.184,0.078
+malignant,False,36,0.5277777777777778,0.201,0.11
+malignant,True,174,0.7873563218390804,0.4,0.195

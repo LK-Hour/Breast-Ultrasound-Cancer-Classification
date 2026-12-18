@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+data/
+artifacts/*.npz
+artifacts/*.pt
+.ipynb_checkpoints/

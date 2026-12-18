@@ -1,0 +1,26 @@
+system,model,features,week,macro_f1,balanced_acc,accuracy,macro_auc,recall_normal,recall_benign,recall_malignant,mal_sensitivity,mal_specificity,mal_auc,macro_f1_sd,macro_f1_ci95,pooled_macro_f1,train_test_gap,fit_seconds_per_fold
+ResNet18 fine-tuned · Image (224×224),ResNet18 fine-tuned,Image (224×224),W7,0.783,0.803,0.798,0.931,0.792,0.782,0.837,0.837,0.868,0.931,0.051,"[0.747, 0.811]",0.784,0.17,55.62
+SVM (RBF) · ResNet18 (512),SVM (RBF),ResNet18 (512),W6,0.744,0.736,0.767,0.897,0.702,0.832,0.673,0.673,0.896,0.893,0.045,"[0.713, 0.780]",0.744,0.236,2.241
+Gradient boosting · ResNet18 (512),Gradient boosting,ResNet18 (512),W6,0.738,0.737,0.76,0.892,0.72,0.811,0.679,0.679,0.885,0.886,0.042,"[0.705, 0.773]",0.738,0.261,125.324
+MLP · ResNet18 (512),MLP,ResNet18 (512),W7,0.735,0.737,0.762,0.893,0.709,0.815,0.686,0.686,0.894,0.888,0.046,"[0.708, 0.775]",0.737,0.23,2.612
+Logistic regression · ResNet18 (512),Logistic regression,ResNet18 (512),W4,0.727,0.753,0.742,0.892,0.795,0.729,0.735,0.735,0.853,0.88,0.044,"[0.705, 0.771]",0.726,0.214,0.634
+SVM (linear) · ResNet18 (512),SVM (linear),ResNet18 (512),W6,0.722,0.72,0.745,0.88,0.715,0.802,0.644,0.644,0.885,0.865,0.058,"[0.703, 0.773]",0.723,0.209,0.75
+Random forest · ResNet18 (512),Random forest,ResNet18 (512),W6,0.721,0.727,0.739,0.885,0.745,0.776,0.659,0.659,0.865,0.876,0.037,"[0.684, 0.751]",0.721,0.273,11.351
+k-nearest neighbours · ResNet18 (512),k-nearest neighbours,ResNet18 (512),W6,0.677,0.714,0.697,0.862,0.815,0.689,0.64,0.64,0.86,0.849,0.039,"[0.636, 0.706]",0.678,0.322,0.37
+Decision tree · ResNet18 (512),Decision tree,ResNet18 (512),W6,0.586,0.613,0.612,0.735,0.626,0.613,0.602,0.602,0.77,0.714,0.051,"[0.556, 0.632]",0.588,0.25,0.753
+Logistic regression · Hand-crafted (39),Logistic regression,Hand-crafted (39),W4,0.578,0.619,0.594,0.777,0.614,0.531,0.713,0.713,0.78,0.8,0.035,"[0.531, 0.604]",0.578,0.083,0.3
+SVM (RBF) · Hand-crafted (39),SVM (RBF),Hand-crafted (39),W6,0.539,0.528,0.642,0.76,0.22,0.817,0.546,0.546,0.885,0.808,0.043,"[0.521, 0.599]",0.541,0.262,0.524
+Random forest · Hand-crafted (39),Random forest,Hand-crafted (39),W6,0.536,0.538,0.61,0.72,0.273,0.697,0.643,0.643,0.837,0.8,0.044,"[0.494, 0.567]",0.537,0.448,3.286
+Gradient boosting · Hand-crafted (39),Gradient boosting,Hand-crafted (39),W6,0.527,0.528,0.608,0.714,0.256,0.711,0.616,0.616,0.843,0.789,0.049,"[0.504, 0.578]",0.529,0.468,5.856
+SVM (linear) · Hand-crafted (39),SVM (linear),Hand-crafted (39),W6,0.522,0.514,0.644,0.759,0.178,0.849,0.514,0.514,0.891,0.798,0.034,"[0.473, 0.549]",0.524,0.071,0.328
+MLP · Hand-crafted (39),MLP,Hand-crafted (39),W7,0.487,0.496,0.626,0.735,0.128,0.816,0.544,0.544,0.873,0.791,0.067,"[0.455, 0.525]",0.497,0.178,1.167
+k-nearest neighbours · Hand-crafted (39),k-nearest neighbours,Hand-crafted (39),W6,0.465,0.464,0.59,0.68,0.13,0.784,0.476,0.476,0.885,0.761,0.046,"[0.419, 0.484]",0.466,0.339,0.12
+Gradient boosting · Image size only (3),Gradient boosting,Image size only (3),W6,0.459,0.484,0.49,0.665,0.428,0.484,0.54,0.54,0.744,0.694,0.026,"[0.423, 0.497]",0.461,0.282,2.05
+Random forest · Image size only (3),Random forest,Image size only (3),W6,0.454,0.479,0.486,0.67,0.417,0.481,0.54,0.54,0.737,0.703,0.026,"[0.417, 0.494]",0.456,0.302,2.219
+Decision tree · Hand-crafted (39),Decision tree,Hand-crafted (39),W6,0.442,0.452,0.497,0.616,0.284,0.549,0.524,0.524,0.784,0.696,0.043,"[0.410, 0.478]",0.445,0.332,0.169
+k-nearest neighbours · Image size only (3),k-nearest neighbours,Image size only (3),W6,0.43,0.431,0.515,0.626,0.303,0.677,0.314,0.314,0.844,0.647,0.033,"[0.387, 0.464]",0.432,0.334,0.118
+Decision tree · Image size only (3),Decision tree,Image size only (3),W6,0.427,0.449,0.46,0.606,0.443,0.485,0.419,0.419,0.773,0.618,0.03,"[0.387, 0.460]",0.43,0.294,0.125
+Logistic regression · Image size only (3),Logistic regression,Image size only (3),W4,0.302,0.38,0.304,0.575,0.469,0.15,0.521,0.521,0.488,0.525,0.024,"[0.279, 0.342]",0.304,0.006,0.207
+MLP · Image size only (3),MLP,Image size only (3),W7,0.286,0.352,0.565,0.597,0.002,0.966,0.089,0.089,0.97,0.619,0.039,"[0.258, 0.304]",0.291,0.012,0.616
+SVM (RBF) · Image size only (3),SVM (RBF),Image size only (3),W6,0.284,0.348,0.558,0.634,0.01,0.954,0.081,0.081,0.964,0.638,0.034,"[0.256, 0.304]",0.288,0.017,0.422
+SVM (linear) · Image size only (3),SVM (linear),Image size only (3),W6,0.241,0.334,0.561,0.566,0.002,1.0,0.0,0.0,1.0,0.509,0.006,"[0.232, 0.259]",0.241,0.002,0.206
